@@ -1,0 +1,25 @@
+================================================================
+======== txAdmin v8.0.1 atop fxserver 25770 Starting - 05/03/2026 04:12:58
+================================================================
+[04:13:31][Alucard_Fagner] created admins file
+================================================================
+======== txAdmin v8.0.1 atop fxserver 25770 Starting - 05/03/2026 12:39:01
+================================================================
+[12:39:11][Alucard_Fagner] logged in from 127.0.0.1 via cfxre
+[12:40:23][Alucard_Fagner] Config changes: 
+[12:40:23][Alucard_Fagner] Changing global settings via setup stepper and started Deployer.
+[12:40:31][Alucard_Fagner] Setting recipe.
+[12:41:50][Alucard_Fagner] Running recipe.
+[12:45:12][Alucard_Fagner] Config changes: server.dataPath
+[12:45:12][Alucard_Fagner] Completed and committed server deploy.
+[12:46:17][Alucard_Fagner] [Alucard_Fagner] executed "RESTART SERVER"
+================================================================
+======== txAdmin v8.0.1 atop fxserver 25770 Starting - 05/03/2026 12:58:41
+================================================================
+[13:01:37][Alucard_Fagner] logged in from 127.0.0.1 via cfxre
+[13:02:27][Alucard_Fagner] [Alucard_Fagner] executed "START SERVER"
+[13:02:47][Alucard_Fagner] Config changes: server.dataPath
+[13:02:47][Alucard_Fagner] Resetting server data settings.
+[13:02:59][Alucard_Fagner] Config changes: server.dataPath
+[13:02:59][Alucard_Fagner] Changing global/fxserver settings via setup stepper.
+[13:16:25][Alucard_Fagner] Ensured resource "qbr-adminmenu"
